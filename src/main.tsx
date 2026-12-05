@@ -3,18 +3,30 @@ import { StrictMode, Suspense, lazy, useState } from "react";
 import type { ComponentType } from "react";
 import { createRoot } from "react-dom/client";
 
-const modules = import.meta.glob<{
-  default: ComponentType;
-}>("./generated/Component*.tsx");
+const groups = import.meta.glob<{
+  components: ComponentType[];
+}>("./generated/groups/Group*.ts");
 
-const components = Array.from({ length: 20 }, (_, i) => {
-  const loader = modules[`./generated/Component${i}.tsx`];
+const ComponentGroup = lazy(async () => {
+  const load = groups["./generated/groups/Group0.ts"];
 
-  if (!loader) {
-    throw new Error(`Missing component ${i}`);
+  if (!load) {
+    throw new Error("Component group not found");
   }
 
-  return lazy(loader);
+  const { components } = await load();
+
+  return {
+    default: function Group() {
+      return (
+        <>
+          {components.slice(0, 20).map((Component, i) => (
+            <Component key={i} />
+          ))}
+        </>
+      );
+    },
+  };
 });
 
 function App() {
@@ -24,14 +36,12 @@ function App() {
     <main>
       <h1>Linear Engineering Lab</h1>
 
-      <p>Available modules: {Object.keys(modules).length}</p>
+      <p>Available groups: {Object.keys(groups).length}</p>
 
       <button onClick={() => setCount((c) => c + 1)}>Count: {count}</button>
 
       <Suspense fallback={<p>Loading...</p>}>
-        {components.map((Component, i) => (
-          <Component key={i} />
-        ))}
+        <ComponentGroup />
       </Suspense>
     </main>
   );
