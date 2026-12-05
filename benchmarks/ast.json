@@ -1,0 +1,165 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "total",
+            "start": 7,
+            "end": 12
+          },
+          "init": {
+            "type": "BinaryExpression",
+            "left": {
+              "type": "Literal",
+              "value": 10,
+              "raw": "10",
+              "start": 15,
+              "end": 17
+            },
+            "operator": "+",
+            "right": {
+              "type": "Literal",
+              "value": 20,
+              "raw": "20",
+              "start": 20,
+              "end": 22
+            },
+            "start": 15,
+            "end": 22
+          },
+          "start": 7,
+          "end": 22
+        }
+      ],
+      "start": 1,
+      "end": 23
+    },
+    {
+      "type": "FunctionDeclaration",
+      "id": {
+        "type": "Identifier",
+        "name": "add",
+        "start": 34,
+        "end": 37
+      },
+      "generator": false,
+      "async": false,
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "a",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "type": "Identifier",
+          "name": "b",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ReturnStatement",
+            "argument": {
+              "type": "BinaryExpression",
+              "left": {
+                "type": "Identifier",
+                "name": "a",
+                "start": 55,
+                "end": 56
+              },
+              "operator": "+",
+              "right": {
+                "type": "Identifier",
+                "name": "b",
+                "start": 59,
+                "end": 60
+              },
+              "start": 55,
+              "end": 60
+            },
+            "start": 48,
+            "end": 61
+          }
+        ],
+        "start": 44,
+        "end": 63
+      },
+      "expression": false,
+      "start": 25,
+      "end": 63
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "console",
+            "start": 65,
+            "end": 72
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log",
+            "start": 73,
+            "end": 76
+          },
+          "optional": false,
+          "computed": false,
+          "start": 65,
+          "end": 76
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "add",
+              "start": 77,
+              "end": 80
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "total",
+                "start": 81,
+                "end": 86
+              },
+              {
+                "type": "Literal",
+                "value": 5,
+                "raw": "5",
+                "start": 88,
+                "end": 89
+              }
+            ],
+            "optional": false,
+            "start": 77,
+            "end": 90
+          }
+        ],
+        "optional": false,
+        "start": 65,
+        "end": 91
+      },
+      "start": 65,
+      "end": 92
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 93
+}
