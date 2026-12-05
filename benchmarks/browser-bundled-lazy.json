@@ -1,0 +1,102 @@
+[
+  {
+    "run": 1,
+    "status": "passed",
+    "appReadyMs": 50566,
+    "requests": 24,
+    "domContentLoaded": 392.40000000596046,
+    "loadTime": 392.5,
+    "resourceCount": 23,
+    "transferBytes": 4028829
+  },
+  {
+    "run": 2,
+    "status": "passed",
+    "appReadyMs": 6021,
+    "requests": 26,
+    "domContentLoaded": 339.20000000298023,
+    "loadTime": 339.20000000298023,
+    "resourceCount": 23,
+    "transferBytes": 4015918
+  },
+  {
+    "run": 3,
+    "status": "passed",
+    "appReadyMs": 15082,
+    "requests": 26,
+    "domContentLoaded": 301.6000000089407,
+    "loadTime": 301.6000000089407,
+    "resourceCount": 23,
+    "transferBytes": 4015918
+  },
+  {
+    "run": 4,
+    "status": "passed",
+    "appReadyMs": 9572,
+    "requests": 26,
+    "domContentLoaded": 395.19999998807907,
+    "loadTime": 395.19999998807907,
+    "resourceCount": 23,
+    "transferBytes": 4015918
+  },
+  {
+    "run": 5,
+    "status": "passed",
+    "appReadyMs": 36265,
+    "requests": 26,
+    "domContentLoaded": 362.1000000089407,
+    "loadTime": 362.20000000298023,
+    "resourceCount": 23,
+    "transferBytes": 4015918
+  },
+  {
+    "run": 6,
+    "status": "passed",
+    "appReadyMs": 14601,
+    "requests": 26,
+    "domContentLoaded": 556,
+    "loadTime": 556.2000000029802,
+    "resourceCount": 23,
+    "transferBytes": 4015958
+  },
+  {
+    "run": 7,
+    "status": "passed",
+    "appReadyMs": 56349,
+    "requests": 26,
+    "domContentLoaded": 337,
+    "loadTime": 337,
+    "resourceCount": 23,
+    "transferBytes": 4015958
+  },
+  {
+    "run": 8,
+    "status": "passed",
+    "appReadyMs": 8453,
+    "requests": 26,
+    "domContentLoaded": 295.40000000596046,
+    "loadTime": 295.40000000596046,
+    "resourceCount": 23,
+    "transferBytes": 4015958
+  },
+  {
+    "run": 9,
+    "status": "passed",
+    "appReadyMs": 12338,
+    "requests": 26,
+    "domContentLoaded": 586.7000000029802,
+    "loadTime": 586.7999999970198,
+    "resourceCount": 23,
+    "transferBytes": 4015958
+  },
+  {
+    "run": 10,
+    "status": "passed",
+    "appReadyMs": 65107,
+    "requests": 26,
+    "domContentLoaded": 544.2000000029802,
+    "loadTime": 544.3000000119209,
+    "resourceCount": 23,
+    "transferBytes": 4015958
+  }
+]
